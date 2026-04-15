@@ -3,6 +3,10 @@
 ## 📌 Sobre o Projeto
 Desenvolvi este dashboard com o objetivo de analisar o desempenho de vendas, custos de envio e margem de lucro, proporcionando uma visão clara para suporte à tomada de decisão.
 
+## 📈 Dashboard
+
+![Dashboard](https://raw.githubusercontent.com/RyllerF/dashboard-vendas-powerbi/refs/heads/main/dash-vendas/img/dashboard.png)
+
 ## 🎯 Principais Análises
 - Valor total de vendas por modo de envio  
 - Média de lucro por categoria  
